@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quicknote"
+version = "1.0.0"
+description = "Fast local notes with a global hotkey - capture a thought without leaving your app."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hassan Elsayed", email = "acc.hassan.2012@gmail.com" }]
+keywords = ["windows", "notes", "quicknote", "hotkey", "productivity", "cli", "tkinter"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Win32 (MS Windows)",
+  "Environment :: X11 Applications",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/hassanelsayed91/quicknote"
+Issues = "https://github.com/hassanelsayed91/quicknote/issues"
+Changelog = "https://github.com/hassanelsayed91/quicknote/blob/main/CHANGELOG.md"
+
+[project.scripts]
+quicknote = "quicknote.cli:main"
+
+[tool.setuptools]
+packages = ["quicknote"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
